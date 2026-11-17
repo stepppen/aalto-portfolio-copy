@@ -18,7 +18,7 @@ experience:
     what: Product Designer, Wissenschaftlicher Mitarbeiter
     where: Kymu, Zürich
   - when: 2025–26
-    what: UX Engineer (Zivildienst)
+    what: UX Designer (Zivildienst)
     where: Sensory-Motor Systems Lab, ETH Zürich
   - when: "2024"
     what: HMI Designer, Praktikum

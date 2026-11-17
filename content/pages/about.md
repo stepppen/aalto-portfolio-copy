@@ -19,7 +19,7 @@ experience:
     what: Product Designer, Research Associate
     where: Kymu, Zurich
   - when: 2025–26
-    what: UX Engineer (civil service)
+    what: UX Designer (civil service)
     where: Sensory-Motor Systems Lab, ETH Zurich
   - when: "2024"
     what: HMI Designer, internship
